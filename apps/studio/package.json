@@ -14,11 +14,11 @@
     "@chukta/content": "*",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sanity": "6.18.0",
-    "styled-components": "6.6.0"
+    "sanity": "6.25.0",
+    "styled-components": "6.7.0"
   },
   "devDependencies": {
-    "@types/react": "^19",
+    "@types/react": "^19.3.3",
     "typescript": "7.0.2"
   }
 }
